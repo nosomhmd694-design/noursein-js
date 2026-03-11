@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nourseina 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="download (1).jpg">
+</head>
+<body>
+    <div class="container">
+        <h1>Scoring System</h1>
+
+        <div id="form">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="number" id="s1" placeholder="Subject 1">
+            <input type="number" id="s2" placeholder="Subject 2">
+            <input type="number" id="s3" placeholder="Subject 3">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div id="controls">
+            <label>Filter:
+                <select id="filter" onchange="displayStudents()">
+                    <option value="all">All</option>
+                    <option value="pass">Pass</option>
+                    <option value="fail">Fail</option>
+                </select>
+            </label>
+
+            <label>Sort:
+                <select id="sort" onchange="displayStudents()">
+                    <option value="name">Name</option>
+                    <option value="percentage">Percentage</option>
+                </select>
+            </label>
+
+            <button onclick="downloadCSV()">Download CSV</button>
+        </div>
+
+        <h2>Students List</h2>
+        <table id="studentsTable">
+            <tr>
+                <th>Name</th>
+                <th>Subject 1</th>
+                <th>Subject 2</th>
+                <th>Subject 3</th>
+                <th>Total</th>
+                <th>Percentage</th>
+                <th>Result</th>
+                <th>Actions</th>
+            </tr>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="server.js"></script>
+</body>
+</html>
